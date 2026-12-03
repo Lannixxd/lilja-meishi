@@ -1,0 +1,21 @@
+{
+  "name": "lilja-meishi",
+  "version": "1.0.0",
+  "description": "「回应」— Lanni P · 葛城リーリヤ担当 P 名片 (fan-made, SVG → PNG)",
+  "main": "build_wish.cjs",
+  "scripts": {
+    "build": "node build_wish.cjs",
+    "previews": "node tools/previews.cjs",
+    "build:v1": "node build.cjs"
+  },
+  "keywords": [],
+  "author": "Lanni P",
+  "license": "MIT",
+  "dependencies": {
+    "opentype.js": "^2.0.0",
+    "perfect-freehand": "^1.2.3",
+    "svg-path-properties": "^2.2.0",
+    "playwright": "^1.63.0"
+  },
+  "private": true
+}
